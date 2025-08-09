@@ -1,0 +1,34 @@
+:root{
+    --preto: #000000;
+    --cinza: #CCCCCC;
+    --amarelo: #DAFF01;
+    --roxo: #9353FF;
+    --branco: #FFFFFF;
+}
+
+.texto-menor{
+    font-size: 13px;
+}
+
+.divs-facilidades{
+    width: 325px;
+}
+
+.cor-facilidades{
+    color: var(--amarelo);
+}
+
+.botao-lilas{
+    background-color: var(--roxo);
+    color: var(--branco);
+}
+
+.posicao{
+    top: 40%;
+}
+
+@media(max-width: 767px){
+    .posicao{
+        top:60%;
+    }
+}
